@@ -1,13 +1,8 @@
 import React from 'react';
+import type { HeaderProps } from '../../types/index';
 
 
-interface HeaderProps {
-    activeSection?: string;
-    sections?: Array<{ id: string; label: string; url: string }>;
-    services?: Array<{ id: string; label: string; url: string }>;
-  }
-  
-  /**
+/**
  * Компонент шапки сайта
  * Содержит навигацию по разделам новостей
  * Содержит навигацию по разделам сервиса
