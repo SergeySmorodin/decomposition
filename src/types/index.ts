@@ -78,11 +78,12 @@ export interface WeatherWidgetProps {
 }
 
 // Типы для трафика
-export interface TrafficDataType {
-  city: string;
+export interface TrafficWidgetProps {
+  city?: string;
   score: number;
   description: string;
-  updateTime: string;
+  mapUrl?: string;
+  updateTime?: string;
 }
   
 // Типы для виджетов
@@ -113,7 +114,7 @@ export interface MockData {
   currencyData: CurrencyRateType[];
   servicesData: ServiceType[];
   weatherData: WeatherWidgetProps;
-  trafficData: TrafficDataType;
+  trafficData: TrafficWidgetProps;
   afishaData: EntertainmentItemType[];
   adData: AdBannerProps;
   sections: Array<{ id: string; label: string; url: string }>;
