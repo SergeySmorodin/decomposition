@@ -1,0 +1,99 @@
+{
+    "sections": [
+      { "id": "now", "label": "Сейчас", "url": "/now" },
+      { "id": "world", "label": "В мире", "url": "/world" },
+      { "id": "sport", "label": "Спорт", "url": "/sport" },
+      { "id": "tech", "label": "Технологии", "url": "/tech" }
+    ],
+    "headerServices": [
+      { "id": "settings", "label": "Настройка", "url": "/settings" },
+      { "id": "mail", "label": "Почта", "url": "/mail" },
+      { "id": "disk", "label": "Диск", "url": "/disk" },
+      { "id": "calendar", "label": "Календарь", "url": "/calendar" }
+    ],
+    "newsData": [
+      {
+        "id": 1,
+        "icon": "📰",
+        "title": "В России предложили ввести налоговые льготы для IT-компаний",
+        "url": "/news/1",
+        "source": "РИА Новости",
+        "time": "10:30"
+      },
+      {
+        "id": 2,
+        "icon": "📰",
+        "title": "ЦБ сохранил ключевую ставку на уровне 21%",
+        "url": "/news/2",
+        "source": "Интерфакс",
+        "time": "09:45"
+      },
+      {
+        "id": 3,
+        "icon": "📰",
+        "title": "В Москве стартовал фестиваль \"Круг света\"",
+        "url": "/news/3",
+        "source": "ТАСС",
+        "time": "08:20"
+      },
+      {
+        "id": 4,
+        "icon": "📰",
+        "title": "Российские ученые разработали новый метод лечения",
+        "url": "/news/4",
+        "source": "Известия",
+        "time": "вчера"
+      }
+    ],
+    "currencyData": [
+      { "code": "USD", "name": "Доллар США", "value": 91.45, "change": 0.15 },
+      { "code": "EUR", "name": "Евро", "value": 98.72, "change": -0.23 },
+      { "code": "CNY", "name": "Юань", "value": 12.58, "change": 0.05 }
+    ],
+    "servicesData": [
+        { "id": "video", "name": "Видео", "url": "/video" },
+        { "id": "images", "name": "Картинки", "url": "/images" },
+        { "id": "news", "name": "Новости", "url": "/news" },
+        { "id": "maps", "name": "Карты", "url": "/maps" },
+        { "id": "market", "name": "Маркет", "url": "/market" },
+        { "id": "translate", "name": "Переводчик", "url": "/translate" },
+        { "id": "disk", "name": "Диск", "url": "/disk" },
+        { "id": "music", "name": "Музыка", "url": "/music" }
+      ],
+    "weatherData": {
+      "city": "Москва",
+      "temperature": -5,
+      "condition": "облачно",
+      "icon": "☁️",
+      "details": [
+        { "label": "Ветер", "value": "3 м/с" },
+        { "label": "Влажность", "value": "78%" },
+        { "label": "Давление", "value": "748 мм" }
+      ]
+    },
+    "trafficData": {
+      "city": "Москва",
+      "score": 7,
+      "description": "Местами затруднения",
+      "updateTime": "обновлено 5 мин назад"
+    },
+    "afishaData": [
+      { "title": "Аватар: Путь воды", "subtitle": "кино", "url": "/afisha/1", "icon": "🎬" },
+      { "title": "Чебурашка", "subtitle": "кино", "url": "/afisha/2", "icon": "🎬" },
+      { "title": "Щелкунчик", "subtitle": "театр", "url": "/afisha/3", "icon": "🎭" }
+    ],
+    "adData": {
+      "imageUrl": "https://apanshin.ru/wp-content/uploads/2022/10/Yandeks-direkt.jpg",
+      "title": "Рекламное объявление",
+      "description": "Лучшие предложения только сегодня!",
+      "linkUrl": "/ad",
+      "size": "large"
+    },
+    "footerLinks": [
+      { "label": "О компании", "url": "/about" },
+      { "label": "Правила", "url": "/rules" },
+      { "label": "Реклама", "url": "/advertising" },
+      { "label": "Помощь", "url": "/help" }
+    ],
+    "copyright": "Новостной портал"
+  }
