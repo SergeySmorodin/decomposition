@@ -1,5 +1,6 @@
 import React, { type SyntheticEvent } from 'react';
 
+
 interface SearchBarProps {
   searchExamples?: Array<{ text: string; url: string }>;
   onSearch?: (query: string) => void;

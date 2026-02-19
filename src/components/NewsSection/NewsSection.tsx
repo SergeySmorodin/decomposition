@@ -5,7 +5,6 @@ import type { NewsSectionProps } from '../../types/index';
 /**
  * Компонент секции главных новостей
  * Отображает заголовок "Сейчас в СМИ" и список основных новостей
- * Использует компонент NewsItem для каждого элемента списка
  */
 export const NewsSection: React.FC<NewsSectionProps> = ({ 
     title = 'Сейчас в СМИ',
